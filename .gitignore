@@ -1,0 +1,4 @@
+saida/
+__pycache__/
+*.blend1
+.venv/
